@@ -43,5 +43,15 @@
     "from": "fr/conditions.html",
     "to": "/fr/heranca-portugal-nao-residentes.html",
     "lang": "fr"
+  },
+  {
+    "from": "en/book-consultation.html",
+    "to": "/en/legal-consultation.html",
+    "lang": "en"
+  },
+  {
+    "from": "mica-criptoativos.html",
+    "to": "/contas-estrangeiro-irs-w-8ben.html",
+    "lang": "pt-PT"
   }
 ]
