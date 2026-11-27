@@ -111,6 +111,7 @@ function patchHead(html, relPath) {
     ogLocale = relPath.includes('buying-property-portugal-us-citizens') ? 'en_US' : 'en_GB';
   }
   if (relPath.startsWith('fr/')) ogLocale = 'fr_FR';
+  if (relPath.startsWith('zh/')) ogLocale = 'zh_CN';
 
   let out = html;
 

@@ -3,7 +3,8 @@
   "hubs": {
     "pt": "/",
     "en": "/en/index.html",
-    "fr": "/fr/index.html"
+    "fr": "/fr/index.html",
+    "zh": "/zh/index.html"
   },
   "clusters": [
     {

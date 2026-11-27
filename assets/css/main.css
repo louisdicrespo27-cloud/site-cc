@@ -2397,3 +2397,25 @@ summary:focus-visible{
 .artigo-contacto__passos strong{
   color: var(--text);
 }
+
+/* Páginas em chinês: tipos de letra do sistema com caracteres CJK */
+html[lang^="zh"] body{
+  font-family: 'Plus Jakarta Sans', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+}
+html[lang^="zh"] h1, html[lang^="zh"] h2, html[lang^="zh"] h3{
+  font-family: 'Fraunces', 'Songti SC', 'Noto Serif SC', 'SimSun', serif;
+}
+
+/* Seletor de 4 idiomas em ecrãs estreitos: o botão do menu tem de caber */
+@media (max-width: 480px){
+  .header-tools{ gap: 4px; }
+  .language-switcher__list{ gap: 0; letter-spacing: 0; }
+  .language-switcher__list li:not(:last-child)::after{ display: none; }
+  .language-switcher a,
+  .language-switcher__current{ min-width: 34px; padding: 0 3px; }
+}
+@media (max-width: 360px){
+  .header-tools{ gap: 2px; }
+  .language-switcher a,
+  .language-switcher__current{ min-width: 26px; padding: 0 1px; font-size: 0.72rem; }
+}

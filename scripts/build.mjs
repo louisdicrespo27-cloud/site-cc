@@ -69,9 +69,11 @@ const SWITCHER_LABELS = {
   pt: 'Idioma',
   en: 'Language',
   fr: 'Langue',
+  zh: '语言',
 };
 
-const HREFLANG = { pt: 'pt-PT', en: 'en', fr: 'fr' };
+const HREFLANG = { pt: 'pt-PT', en: 'en', fr: 'fr', zh: 'zh-Hans' };
+const LANG_LABEL = { pt: 'PT', en: 'EN', fr: 'FR', zh: '中文' };
 
 function isRedirectStub(html) {
   return (
@@ -119,6 +121,7 @@ function extractI18nKey(html, rel) {
 function detectLang(rel) {
   if (rel.startsWith('en/')) return 'en';
   if (rel.startsWith('fr/')) return 'fr';
+  if (rel.startsWith('zh/')) return 'zh';
   return 'pt';
 }
 
@@ -141,7 +144,7 @@ function resolveClusterUrls(i18nMap, key, fromRel) {
   const cluster = i18nMap.clusters.find((c) => c.key === key);
   const hubs = i18nMap.hubs;
   const result = {};
-  for (const lang of ['pt', 'en', 'fr']) {
+  for (const lang of ['pt', 'en', 'fr', 'zh']) {
     const abs = cluster && cluster[lang] ? cluster[lang] : hubs[lang];
     result[lang] = relativeHref(fromRel, clusterPathToFile(abs));
   }
@@ -150,11 +153,11 @@ function resolveClusterUrls(i18nMap, key, fromRel) {
 
 function renderLangItem(langCode, href, isCurrent) {
   const hreflang = HREFLANG[langCode];
-  const label = langCode.toUpperCase();
+  const label = LANG_LABEL[langCode];
   if (isCurrent) {
-    return `<span class="language-switcher__current" aria-current="page" lang="${langCode === 'pt' ? 'pt' : langCode}">${label}</span>`;
+    return `<span class="language-switcher__current" aria-current="page" lang="${langCode === 'zh' ? 'zh-Hans' : langCode}">${label}</span>`;
   }
-  return `<a href="${href}" hreflang="${hreflang}" lang="${langCode === 'pt' ? 'pt' : langCode}">${label}</a>`;
+  return `<a href="${href}" hreflang="${hreflang}" lang="${langCode === 'zh' ? 'zh-Hans' : langCode}">${label}</a>`;
 }
 
 function buildLanguageSwitcher(fromRel, currentLang, i18nKey, i18nMap) {
@@ -163,11 +166,13 @@ function buildLanguageSwitcher(fromRel, currentLang, i18nKey, i18nMap) {
   const ptItem = renderLangItem('pt', urls.pt, currentLang === 'pt');
   const enItem = renderLangItem('en', urls.en, currentLang === 'en');
   const frItem = renderLangItem('fr', urls.fr, currentLang === 'fr');
+  const zhItem = renderLangItem('zh', urls.zh, currentLang === 'zh');
   return `<nav class="language-switcher" aria-label="${label}">
   <ul class="language-switcher__list">
     <li>${ptItem}</li>
     <li>${enItem}</li>
     <li>${frItem}</li>
+    <li>${zhItem}</li>
   </ul>
 </nav>`;
 }
@@ -213,12 +218,14 @@ function replaceBuiltFooterRegion(html, footerHtml) {
 function resolveHeaderPartial(rel) {
   if (rel.startsWith('en/')) return path.join(PARTIALS, 'header-en.html');
   if (rel.startsWith('fr/')) return path.join(PARTIALS, 'header-fr.html');
+  if (rel.startsWith('zh/')) return path.join(PARTIALS, 'header-zh.html');
   return path.join(PARTIALS, 'header.html');
 }
 
 function resolveFooterPartial(rel) {
   if (rel.startsWith('en/')) return path.join(PARTIALS, 'footer-en.html');
   if (rel.startsWith('fr/')) return path.join(PARTIALS, 'footer-fr.html');
+  if (rel.startsWith('zh/')) return path.join(PARTIALS, 'footer-zh.html');
   return path.join(PARTIALS, 'footer.html');
 }
 
