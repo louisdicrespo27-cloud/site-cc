@@ -2,6 +2,9 @@
    estar carregada, e não a carrega quando o visitante pediu poupança de dados ou tem
    uma ligação lenta. Nesses casos o espaço da animação é escondido. */
 (function () {
+  // Pasta assets/js/ a partir do próprio ficheiro, para funcionar em /, /en/ e /fr/.
+  var me = document.currentScript && document.currentScript.src;
+  var base = me ? me.replace(/carregar-rede\.js.*$/, '') : 'assets/js/';
   var wrap = document.querySelector('.palco-wrap');
   if (!wrap) return;
   var c = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
@@ -15,7 +18,7 @@
     document.body.appendChild(s);
   }
   function iniciar() {
-    carregar('assets/js/vendor/three.min.js', function () { carregar('assets/js/rede-neural.js'); });
+    carregar(base + 'vendor/three.min.js', function () { carregar(base + 'rede-neural.js'); });
   }
   if (document.readyState === 'complete') iniciar();
   else window.addEventListener('load', iniciar);

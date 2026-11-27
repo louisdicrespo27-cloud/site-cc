@@ -650,15 +650,19 @@ document.addEventListener('DOMContentLoaded', () => {
       setNavGroupOpen(group, !expanded);
     });
 
+    let closeTimer = null;
     group.addEventListener('mouseenter', () => {
       if (mqCompactNav.matches) return;
+      clearTimeout(closeTimer);
       closeAllNavGroups(group);
       setNavGroupOpen(group, true);
     });
 
     group.addEventListener('mouseleave', () => {
       if (mqCompactNav.matches) return;
-      setNavGroupOpen(group, false);
+      // Pequeno atraso: um desvio rápido do rato não fecha o menu.
+      clearTimeout(closeTimer);
+      closeTimer = setTimeout(() => setNavGroupOpen(group, false), 250);
     });
 
     group.addEventListener('focusin', () => {
