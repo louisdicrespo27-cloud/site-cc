@@ -43,8 +43,8 @@ function group(rel) {
   if (/^(index|particulares|empresas|artigos-e-guias|consulta-juridica|contactos|sobre|advogado-lourinha)/.test(rel)) return 'main';
   if (/condominio|gestao-de-condominio/.test(rel)) return 'condo';
   if (/rgpd|clinica|dados/.test(rel)) return 'rgpd';
+  if (/irs|acoes|anexo-j|mais-valias|dividendos|w-8ben/.test(rel)) return 'tax';
   if (/heranca|estrangeiro|residentes|imovel-portugal/.test(rel)) return 'abroad';
-  if (/irs|acoes|anexo|mais-valias|dividendos|contas-estrangeiro/.test(rel)) return 'tax';
   if (/empresa|gerente|socios|fianca|fatura|cobranca|contratos|agricultura|produto-agricola|construcao|trabalhos-extra|obra|insolvencia|execu/.test(rel)) return 'biz';
   return 'family';
 }
