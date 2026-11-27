@@ -33,6 +33,7 @@ const ROOT_STATIC_FILES = [
   'site.webmanifest',
   'CNAME',
   '_headers',
+  'a18a07fbae6b6c2bf746f498c20aeb85.txt', // chave IndexNow (Bing, Yandex, etc.)
 ];
 
 const EXCLUDED_HTML = new Set(['og-image-template.html']);

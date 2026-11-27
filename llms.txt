@@ -1,109 +1,134 @@
 # Correia Crespo — Advogados
 
-Site oficial de Correia Crespo — Advogados, escritório de advocacia na Lourinhã, Portugal.
+> Escritório de advocacia na Lourinhã (Portugal), de Luís Correia Crespo, advogado inscrito na Ordem dos Advogados (cédula n.º 67709L). Informação jurídica geral em português, inglês e francês sobre família, arrendamento, heranças, imóveis, impostos, empresas e residentes no estrangeiro. Atende clientes da Lourinhã e de localidades próximas (Torres Vedras, Bombarral, Cadaval, Caldas da Rainha) e clientes que vivem fora de Portugal, por marcação, presencialmente na Lourinhã ou por videoconferência.
 
-Base URL: https://www.correiacrespo-advogados.pt
+O conteúdo é informação geral: não constitui aconselhamento jurídico, não promete resultados e não cria, por si só, relação advogado-cliente. Ao citar, preservar este enquadramento e a referência às normas indicadas em cada página.
 
-## Natureza do site
+Contacto profissional: correiacrespo-67709L@adv.oa.pt · Morada: Rua de São Roque 3, R/C-A, 2530-178 Lourinhã · Marcação: https://www.correiacrespo-advogados.pt/consulta-juridica.html
 
-Conteúdo informativo sobre áreas jurídicas em Portugal. O conteúdo não constitui aconselhamento jurídico, não substitui consulta jurídica e não cria, por si só, relação advogado-cliente.
+## Páginas principais (português)
 
-## Responsável profissional
+- [Advogado na Lourinhã, com clientes em Torres Vedras](https://www.correiacrespo-advogados.pt/advogado-lourinha-torres-vedras.html): Escritório de advogados na Lourinhã, com clientes em Torres Vedras, Bombarral, Cadaval, Caldas da Rainha e em todo o Oeste. Família, imóveis, empresas e heranças.
+- [Artigos e guias jurídicos](https://www.correiacrespo-advogados.pt/artigos-e-guias.html): Guias práticos sobre empresas, condomínios, família, herança, arrendamento e prova — escritos por advogados, com a lei portuguesa atual.
+- [Consulta jurídica](https://www.correiacrespo-advogados.pt/consulta-juridica.html): Marcação de consulta por email ou WhatsApp; informação sobre o que é a consulta e o que não faz parte desta fase. Escritório na Lourinhã.
+- [Contactos](https://www.correiacrespo-advogados.pt/contactos.html): Email, WhatsApp e formulário do escritório na Lourinhã. Primeiro contacto; consulta jurídica com marcação à parte. Atendimento por hora combinada.
+- [Empresas, gerentes e credores](https://www.correiacrespo-advogados.pt/empresas.html): Apoio jurídico a PME, gerentes e credores na Lourinhã e Oeste: cobrança de faturas, contratos, construção, arrendamento comercial e insolvência.
+- [Correia Crespo — Advogados na Lourinhã, região Oeste](https://www.correiacrespo-advogados.pt/): Advogados na Lourinhã e no Litoral Oeste. Apoio jurídico a famílias, particulares, PME, gerentes e credores. Consulta por marcação.
+- [Famílias e particulares](https://www.correiacrespo-advogados.pt/particulares.html): Apoio jurídico a famílias e particulares em assuntos de família, menores, imóveis, arrendamento, dívidas, execução, insolvência e assuntos em Portugal.
+- [Luís Correia Crespo — Advogado](https://www.correiacrespo-advogados.pt/sobre.html): Luís Correia Crespo, advogado inscrito na Ordem dos Advogados (cédula 67709L). Escritório na Lourinhã: família, imobiliário, cobrança e insolvência.
 
-Luís Correia Crespo, Advogado, cédula profissional OA n.º 67709L.
+## Particulares: família, arrendamento, prova e imóveis
 
-## Contacto
+- [Divórcio: o que acontece à casa com crédito habitação](https://www.correiacrespo-advogados.pt/divorcio-casa-credito-habitacao.html): Casa comprada em conjunto e crédito habitação: o que acontece ao empréstimo, à casa e a quem fica com o quê depois do divórcio, em Portugal.
+- [Divórcio por mútuo consentimento com filhos menores](https://www.correiacrespo-advogados.pt/divorcio-mutuo-consentimento-filhos-menores.html): O que tem de ficar resolvido: responsabilidades parentais, alimentos, casa de morada de família e os aspetos práticos essenciais, em Portugal.
+- [Antes do temporal: o que documentar e porquê](https://www.correiacrespo-advogados.pt/documentar-antes-do-temporal.html): Depois do temporal, a seguradora pergunta como estava antes. O que documentar em telhados, muros, estufas e máquinas, e com que finalidade.
+- [Como documentar o estado do seu imóvel antes do problema](https://www.correiacrespo-advogados.pt/documentar-estado-imovel-antes-do-problema.html): Obras do vizinho, empreitada, arrendamento, seguro, temporal. Em todos alguém vai perguntar como estava antes. Como preparar essa resposta.
+- [Documento autenticado, relatório técnico e perícia](https://www.correiacrespo-advogados.pt/documento-autenticado-relatorio-tecnico-pericia.html): Autenticação, vistoria, relatório de engenheiro e perícia judicial têm efeitos diferentes. O que cada uma faz — e o que nenhuma delas faz.
+- [Entrega de casa arrendada: evitar a discussão do estado](https://www.correiacrespo-advogados.pt/estado-imovel-arrendamento-entrada-saida.html): No fim do contrato discute-se o que já estava estragado e o que é uso normal. O que convém documentar na entrada e na saída do imóvel.
+- [Documentar o estado do imóvel antes de obras ou entrega](https://www.correiacrespo-advogados.pt/estado-previo-imovel.html): Quando surge um dano, a discussão é a mesma: já existia antes? Apoio jurídico na documentação do estado do imóvel. Lourinhã e Oeste.
+- [Família e menores](https://www.correiacrespo-advogados.pt/familia-menores.html): Divórcio, separação, responsabilidades parentais e questões com menores. Informação geral; consulta por marcação na Lourinhã.
+- [As fotografias do telemóvel servem como prova?](https://www.correiacrespo-advogados.pt/fotografias-como-prova-o-que-falha.html): A lei dá prova plena às fotografias, desde que a parte contrária não impugne a sua exatidão. O que costuma falhar quando isso acontece.
+- [Imobiliário e arrendamento](https://www.correiacrespo-advogados.pt/imobiliario-arrendamento.html): Litígios e negócios sobre imóveis e arrendamento em Portugal. Primeira análise com consulta por marcação; escritório na Lourinhã.
+- [Pensão de alimentos em atraso: o que pode fazer](https://www.correiacrespo-advogados.pt/pensao-alimentos-em-atraso.html): A pensão de alimentos não está a ser paga. Que mecanismos existem em Portugal, o que pode fazer e quando faz sentido agir. Informação prática.
+- [Quanto tempo demora um divórcio em Portugal?](https://www.correiacrespo-advogados.pt/quanto-tempo-demora-divorcio-portugal.html): O prazo depende do tipo de divórcio e do acordo entre as partes. Mútuo consentimento e litigioso: o que muda, o que atrasa e os primeiros passos.
+- [Renda em atraso: o que senhorio e arrendatário devem saber](https://www.correiacrespo-advogados.pt/renda-em-atraso-senhorio-arrendatario.html): Falta de pagamento da renda em Portugal: enquadramento geral para senhorio e arrendatário, documentação útil, incumprimento e aspetos legais a considerar.
+- [Pais não casados: guarda, visitas e alimentos](https://www.correiacrespo-advogados.pt/responsabilidades-parentais-pais-nao-casados.html): Quando os pais não são casados e se separam, é preciso definir com quem fica o filho, os contactos e quem paga o quê. O que a lei prevê em Portugal.
 
-Email profissional: correiacrespo-67709L@adv.oa.pt
-Marcação de consulta: pelo formulário em /consulta-juridica.html ou por WhatsApp, a partir do site
-Localização: Lourinhã, Portugal
-Atendimento: por marcação
+## Empresas, gerentes e cobrança
 
-## Páginas principais
+- [Agricultura: fornecimentos e pagamentos](https://www.correiacrespo-advogados.pt/agricultura-fornecimentos-pagamentos.html): Apoio jurídico a empresas agrícolas, produtores e fornecedores em pagamentos em atraso, vendas de produto, acordos verbais, maquinaria, terrenos e contratos.
+- [Arrendamento comercial e imóveis da empresa](https://www.correiacrespo-advogados.pt/arrendamento-comercial-imoveis-empresas.html): Arrendamento comercial, lojas, armazéns, escritórios, rendas em atraso, obras, cauções, denúncia, entrega do imóvel e conflitos empresariais.
+- [Cobrança de dívidas para empresas](https://www.correiacrespo-advogados.pt/cobranca-dividas-empresas.html): Cobrança de faturas e dívidas comerciais para PME, construção, agricultura, comércio e serviços. Análise de documentos, prazos e vias possíveis.
+- [Cobrança de dívidas em Portugal: injunção e execução](https://www.correiacrespo-advogados.pt/cobranca-dividas-injuncao-execucao.html): Quando faz sentido avançar com injunção ou execução para cobrar uma dívida em Portugal, e porque é que a documentação reunida é decisiva.
+- [Conflito entre sócios: o que a lei permite fazer](https://www.correiacrespo-advogados.pt/conflito-entre-socios-destituicao-gerente.html): Sócios em desacordo, gestão bloqueada, um gerente que ninguém afasta? O que o direito das sociedades permite: destituição, cessão e exclusão de sócio.
+- [Construção civil, obras e subempreitadas](https://www.correiacrespo-advogados.pt/construcao-civil-obras-subempreitadas.html): Apoio jurídico em conflitos de construção civil, obras, subempreitadas, trabalhos extra, pagamentos retidos, defeitos alegados e documentação.
+- [Contratos comerciais para empresas](https://www.correiacrespo-advogados.pt/contratos-comerciais-empresas.html): Revisão de contratos, propostas, prestação de serviços, fornecimentos, pagamentos, prazos e comunicações para pequenas e médias empresas.
+- [Danos em obra: o ónus da prova está contra a construtora](https://www.correiacrespo-advogados.pt/danos-em-obra-onus-da-prova-construtoras.html): Escavações, demolições, vibrações e defeitos: em várias frentes a lei presume a responsabilidade da empresa. O enquadramento legal e a prova.
+- [Execução e insolvência de empresas](https://www.correiacrespo-advogados.pt/execucao-insolvencia-empresas.html): Empresas com execuções, penhoras, dívidas, insolvência, credores, reclamação de créditos e risco para gerentes. Análise por consulta jurídica.
+- [Execuções, cobrança e insolvência](https://www.correiacrespo-advogados.pt/execucoes-insolvencia.html): Cobrança de dívidas, injunções, execução civil e insolvência. Análise da posição de credor ou devedor. Consulta por marcação na Lourinhã.
+- [Fatura por cobrar: primeiros passos para empresas](https://www.correiacrespo-advogados.pt/fatura-por-cobrar-empresa.html): Cliente não pagou uma fatura? Veja que documentos reunir e que cuidados ter antes de avançar para cobrança, injunção, ação ou execução.
+- [Aval e fiança: até onde vai a responsabilidade pessoal](https://www.correiacrespo-advogados.pt/fianca-aval-empresario-responsabilidade-pessoal.html): O que distingue a fiança do aval, que obrigações cada garantia cria e até onde pode responder o património pessoal de quem a presta.
+- [Fissuras depois das obras do vizinho: como provar](https://www.correiacrespo-advogados.pt/fissuras-depois-obras-vizinho-como-provar.html): Surgiram fissuras ou infiltrações depois de uma obra ao lado e dizem-lhe que já estava assim. Que elementos costumam pesar nesta discussão.
+- [Gerente: respondo pelas dívidas da empresa às Finanças?](https://www.correiacrespo-advogados.pt/gerente-responsabilidade-dividas-fiscais-reversao.html): A sociedade por quotas separa o património pessoal, mas essa separação tem exceções. A reversão fiscal sobre o gerente e os meios de defesa.
+- [Insolvência pessoal e exoneração do passivo restante](https://www.correiacrespo-advogados.pt/insolvencia-pessoal-exoneracao-passivo-restante.html): O que significa a insolvência de pessoa singular e em que consiste, em termos gerais, a exoneração do passivo restante em Portugal.
+- [Produto agrícola entregue e não pago](https://www.correiacrespo-advogados.pt/produto-agricola-entregue-nao-pago.html): Produto agrícola entregue sem pagamento: faturas, guias, mensagens, acordos verbais e documentos úteis para produtores e empresas agrícolas.
+- [Empresa em dificuldade: o que fazer antes da insolvência](https://www.correiacrespo-advogados.pt/recuperar-empresa-dificuldade-per-antes-insolvencia.html): Uma empresa viável em dificuldade não tem de esperar pela insolvência. O Processo Especial de Revitalização (PER) e as vias para negociar com credores.
+- [Sociedades, gerentes e empresas familiares](https://www.correiacrespo-advogados.pt/sociedades-gerentes-empresas-familiares.html): Questões societárias em PME e empresas familiares: sócios, gerentes, quotas, saída de sócio, decisões não documentadas, dívidas e responsabilidade.
+- [Trabalhos extra em obra não pagos](https://www.correiacrespo-advogados.pt/trabalhos-extra-obra-nao-pagos.html): Trabalhos extra em obra, alterações ao orçamento e pagamentos retidos: documentos que empresas de construção e subempreiteiros devem reunir.
 
-- Início: /
-- Particulares: /particulares.html
-- Empresas: /empresas.html
-- Artigos e guias (índice): /artigos-e-guias.html
-- Consulta jurídica: /consulta-juridica.html
-- Contactos: /contactos.html
-- Sobre: /sobre.html
+## Condomínios
 
-## Serviços informativos para particulares
+- [Assembleias de condomínio: convocatória, quórum e atas](https://www.correiacrespo-advogados.pt/condominio-assembleias-convocatoria-quorum-atas.html): Uma assembleia mal convocada ou uma ata mal feita deitam por terra as decisões do condomínio. Como convocar, que quórum é preciso e como redigir.
+- [A ata do condomínio como título executivo](https://www.correiacrespo-advogados.pt/condominio-ata-titulo-executivo.html): A ata da assembleia pode valer como título executivo e permitir cobrar sem ação prévia — mas só se cumprir requisitos precisos. Saiba quais são.
+- [Condómino não paga: cobrança e o prazo de 90 dias](https://www.correiacrespo-advogados.pt/condominio-cobranca-quotas-90-dias.html): Desde a Lei 8/2022 o administrador tem de instaurar a cobrança judicial em 90 dias, em certas condições — e pode responder pessoalmente se não o fizer.
+- [Obras nas partes comuns: maiorias e orçamentos](https://www.correiacrespo-advogados.pt/condominio-obras-partes-comuns-maiorias.html): Que maioria é precisa para aprovar obras no condomínio? Quando são obrigatórios três orçamentos? O que distingue conservação de inovação?
+- [Administrador de condomínio: o que mudou com a Lei 8/2022](https://www.correiacrespo-advogados.pt/condominio-responsabilidades-administrador-lei-8-2022.html): A Lei 8/2022 ampliou os deveres do administrador de condomínio — e a possibilidade de responder pessoalmente. Saiba o que mudou e como se proteger.
+- [Vender fração com dívidas: a declaração de encargos](https://www.correiacrespo-advogados.pt/condominio-venda-fracao-dividas-declaracao.html): Desde a Lei 8/2022, o administrador tem 10 dias para emitir a declaração de encargos de uma fração que vai ser vendida. Quem responde pelas dívidas?
+- [Gestão de condomínio: dúvidas de quem administra](https://www.correiacrespo-advogados.pt/gestao-de-condominio.html): Cobrança de quotas, atas com força executiva, venda de frações com dívidas, obras e as responsabilidades do administrador desde a Lei 8/2022.
+- [Obras no condomínio: o que documentar antes de começar](https://www.correiacrespo-advogados.pt/obras-condominio-documentar-antes.html): Obras na fachada, telhado ou garagem podem gerar reclamações de danos nas frações. O que convém documentar antes de a obra começar.
 
-- Família e menores: /familia-menores.html
-- Imobiliário e arrendamento: /imobiliario-arrendamento.html
-- Execuções e insolvência: /execucoes-insolvencia.html
-- Residentes no estrangeiro: /residentes-no-estrangeiro.html
-- Herança em Portugal para não residentes: /heranca-portugal-nao-residentes.html
-- Imóvel em Portugal para não residentes: /imovel-portugal-nao-residentes.html
+## RGPD e dados de saúde
 
-## Serviços informativos para empresas
+- [Clínica dentária precisa de DPO?](https://www.correiacrespo-advogados.pt/clinica-dentaria-precisa-dpo.html): Quando uma clínica dentária pode ter de designar um Encarregado (DPO) e o que distingue essa função da consultoria e auditoria jurídicas em RGPD.
+- [Consentimento e dados de saúde na clínica dentária](https://www.correiacrespo-advogados.pt/consentimento-dados-saude-clinica-dentaria.html): O consentimento na receção não resolve, por si só, o RGPD da clínica dentária. Bases legais para dados de saúde: RGPD e Lei n.º 58/2019.
+- [Conservação do processo clínico na clínica dentária](https://www.correiacrespo-advogados.pt/conservacao-processo-clinico-clinica-dentaria.html): Durante quanto tempo conservar o processo clínico numa clínica dentária em Portugal: RGPD, Lei n.º 58/2019, arquivo deontológico e encerramento.
+- [Erros de RGPD numa clínica dentária](https://www.correiacrespo-advogados.pt/erros-rgpd-comuns-clinica-dentaria.html): Erros frequentes de proteção de dados em clínicas dentárias: consentimento, fornecedores, acessos, avisos e resposta a incidentes. Informação geral.
+- [Que dimensão obriga a clínica a mais deveres de RGPD?](https://www.correiacrespo-advogados.pt/rgpd-clinica-medica-grande-escala.html): Clínicas polivalentes, de imagiologia ou de análises e o conceito de grande escala no RGPD: quando são exigidos DPO e avaliação de impacto.
+- [RGPD para clínicas dentárias](https://www.correiacrespo-advogados.pt/rgpd-clinicas-dentarias.html): Consultoria e auditoria jurídica RGPD para clínicas dentárias: dados de saúde, parecer e plano de ação. Não inclui a função de Encarregado (DPO).
+- [O seu negócio trata dados de saúde? Deveres de RGPD](https://www.correiacrespo-advogados.pt/rgpd-dados-de-saude.html): Clínicas, lares e farmácias tratam dados de saúde e estão sujeitos a obrigações reforçadas no RGPD. O que a lei prevê em cada caso.
+- [Farmácias: Encarregado de Proteção de Dados e RGPD](https://www.correiacrespo-advogados.pt/rgpd-farmacia-protecao-dados.html): As farmácias tratam dados de saúde em grande escala, o que pode implicar a designação de Encarregado de Proteção de Dados. O que a lei prevê.
+- [Lar de idosos: o que a fiscalização RGPD verifica](https://www.correiacrespo-advogados.pt/rgpd-lar-idosos-protecao-dados.html): Estruturas residenciais para idosos e RGPD: o que a lei prevê em matéria de consentimento, videovigilância e gestão de dados de saúde.
+- [Violação de dados na clínica: as primeiras 72 horas](https://www.correiacrespo-advogados.pt/violacao-dados-clinica-primeiras-72-horas.html): O que fazer nas primeiras 72 horas após uma violação de dados pessoais numa clínica dentária: conter, avaliar, documentar e notificar quando aplicável.
 
-- Cobrança de dívidas para empresas: /cobranca-dividas-empresas.html
-- Contratos comerciais: /contratos-comerciais-empresas.html
-- Construção civil, obras e subempreitadas: /construcao-civil-obras-subempreitadas.html
-- Agricultura, fornecimentos e pagamentos: /agricultura-fornecimentos-pagamentos.html
-- Arrendamento comercial e imóveis de empresa: /arrendamento-comercial-imoveis-empresas.html
-- Sociedades, gerentes e empresas familiares: /sociedades-gerentes-empresas-familiares.html
-- Execução e insolvência de empresas: /execucao-insolvencia-empresas.html
+## Residentes no estrangeiro (português)
 
-## Artigos — empresas e gerentes
+- [Herança ou imóvel em Portugal: vivo no estrangeiro](https://www.correiacrespo-advogados.pt/estrangeiro-heranca-imovel-portugal.html): Primeiros passos para quem vive no estrangeiro e precisa de tratar de herança, imóvel, registos, certidões ou procurações em Portugal.
+- [Herança em Portugal para não residentes](https://www.correiacrespo-advogados.pt/heranca-portugal-nao-residentes.html): Herança com bens em Portugal e herdeiro no estrangeiro: habilitação de herdeiros, imposto do selo, partilha e procuração. Informação geral.
+- [Imóvel em Portugal para não residentes](https://www.correiacrespo-advogados.pt/imovel-portugal-nao-residentes.html): Comprar, vender ou arrendar imóvel em Portugal sem residir no país: procuração, NIF, representante fiscal, verificações e mais-valias.
+- [Residentes no estrangeiro](https://www.correiacrespo-advogados.pt/residentes-no-estrangeiro.html): Assunto com vínculo a Portugal e não reside no país: família, imóveis ou crédito com processo aqui. Consulta por marcação, presencial ou à distância.
 
-- Fatura por cobrar: /fatura-por-cobrar-empresa.html
-- Trabalhos extra em obra não pagos: /trabalhos-extra-obra-nao-pagos.html
-- Produto agrícola entregue e não pago: /produto-agricola-entregue-nao-pago.html
-- Reversão fiscal — responsabilidade do gerente: /gerente-responsabilidade-dividas-fiscais-reversao.html
-- Conflito entre sócios e destituição de gerente: /conflito-entre-socios-destituicao-gerente.html
-- Fiança e aval — responsabilidade pessoal: /fianca-aval-empresario-responsabilidade-pessoal.html
-- Recuperar a empresa antes da insolvência (PER): /recuperar-empresa-dificuldade-per-antes-insolvencia.html
+## English — inheritance and wills in Portugal
 
-## Artigos — condomínios
+- [Inheritance in Portugal for Non-Residents: A Guide](https://www.correiacrespo-advogados.pt/en/heranca-portugal-nao-residentes.html): Inherited property in Portugal while living abroad? Declaration of heirs, stamp duty, partition and power of attorney, explained step by step.
+- [Making a Will in Portugal: A Guide for Americans](https://www.correiacrespo-advogados.pt/en/making-a-will-in-portugal.html): Do you need a Portuguese will? The forms of will in Portugal, no joint wills, the reserved share, choosing US law, and how to keep wills in two countries consistent.
+- [Refusing an Inheritance in Portugal (Repúdio): What to Know](https://www.correiacrespo-advogados.pt/en/refuse-inheritance-portugal.html): Refusing an inheritance in Portugal from abroad: what it does, its form and deadlines, why your children may inherit instead, and the trap of refusing “in favor” of someone.
+- [Selling Inherited Property in Portugal from the US](https://www.correiacrespo-advogados.pt/en/selling-inherited-property-portugal.html): Inherited a house in Portugal and live in the US? Who must sign, the steps before a sale, capital gains tax for non-residents, and the mistakes that stall sales.
 
-- Gestão de condomínio (pilar): /gestao-de-condominio.html
-- Responsabilidades do administrador (Lei 8/2022): /condominio-responsabilidades-administrador-lei-8-2022.html
-- Cobrança de quotas e prazo de 90 dias: /condominio-cobranca-quotas-90-dias.html
-- Assembleias — convocatória, quórum e atas: /condominio-assembleias-convocatoria-quorum-atas.html
-- Obras nas partes comuns e maiorias: /condominio-obras-partes-comuns-maiorias.html
-- Ata como título executivo: /condominio-ata-titulo-executivo.html
-- Venda de fração com dívidas — declaração de encargos: /condominio-venda-fracao-dividas-declaracao.html
+## English — living, buying and taxes in Portugal for Americans
 
-## Artigos — RGPD e dados de saúde
+- [About Luís Correia Crespo | Portuguese Lawyer](https://www.correiacrespo-advogados.pt/en/about.html): Luís Correia Crespo, Portuguese lawyer registered with the Bar Association (license 67709L). Property and inheritance for non-residents, in Lourinhã.
+- [Buying Property in Portugal as a US Citizen](https://www.correiacrespo-advogados.pt/en/buying-property-portugal-us-citizens.html): US citizens buying property in Portugal: NIF, fiscal representative, power of attorney, due diligence and legal steps with a Portuguese lawyer.
+- [Buying to Rent in Portugal as a US Investor](https://www.correiacrespo-advogados.pt/en/buying-to-rent-portugal-us-investor.html): Thinking of buying Portuguese property to let? The legal and tax ground a US investor stands on — purchase, rental rules and capital gains explained.
+- [Common GDPR mistakes in a dental clinic](https://www.correiacrespo-advogados.pt/en/common-gdpr-mistakes-dental-clinic.html): Frequent data protection mistakes in dental clinics in Portugal: consent, suppliers, access controls, notices and incident response. General information.
+- [Contact](https://www.correiacrespo-advogados.pt/en/contact.html): Telephone, email and contact form in Lourinhã. Initial inquiry; legal consultation booked separately. By appointment.
+- [Data Breach in a Dental Clinic: First 72 Hours](https://www.correiacrespo-advogados.pt/en/data-breach-dental-clinic-72-hours.html): What to do in the first 72 hours after a personal data breach in a dental clinic operating in Portugal: contain, assess, document and notify when applicable.
+- [GDPR for dental clinics in Portugal](https://www.correiacrespo-advogados.pt/en/data-protection-dental-clinics.html): Legal consultancy and GDPR audit for dental clinics operating in Portugal: health data, legal opinion and action plan. Does not include DPO services.
+- [Does a dental clinic need a DPO?](https://www.correiacrespo-advogados.pt/en/does-dental-clinic-need-dpo.html): When a dental clinic in Portugal may have to appoint a Data Protection Officer (DPO), and how that role differs from legal consultancy under the GDPR.
+- [Do You Need a Fiscal Representative in Portugal?](https://www.correiacrespo-advogados.pt/en/fiscal-representative-portugal-americans.html): Americans need a Portuguese tax number before almost anything else, and the law requires a fiscal representative to be named with it. What that means.
+- [Buying or Selling Property in Portugal as a Non-Resident](https://www.correiacrespo-advogados.pt/en/imovel-portugal-nao-residentes.html): Non-resident with property in Portugal? Power of attorney, NIF, tax representative, purchase checks and capital gains — legal guidance in English.
+- [Portuguese Lawyer for Non-Residents](https://www.correiacrespo-advogados.pt/en/index.html): Legal support for US, UK and Canadian buyers of property in Portugal: NIF, fiscal representative, power of attorney, due diligence. Lourinhã.
+- [Legal consultation](https://www.correiacrespo-advogados.pt/en/legal-consultation.html): Book a consultation by email or WhatsApp; what a consultation involves and what this stage does not cover. Lourinhã, Portugal.
+- [Moving to Portugal from the US in 2026: What Changed](https://www.correiacrespo-advogados.pt/en/moving-to-portugal-from-us-2026.html): Citizenship now takes longer, NHR is gone, and residency is the real timeline. What changed on the Portuguese side of moving from the US.
+- [Portugal Property Taxes for Non-Residents (2026): 7.5% IMT, IMI](https://www.correiacrespo-advogados.pt/en/property-taxes-portugal-non-residents.html): Non-residents buying a home in Portugal now pay a flat 7.5% IMT, with three exceptions set by law. IMT, stamp duty, IMI and AIMI explained for buyers who do not yet live here.
+- [Taxes for Americans Living in Portugal](https://www.correiacrespo-advogados.pt/en/taxes-americans-living-portugal.html): Americans are taxed on worldwide income wherever they live. The Portuguese side — residency, what Portugal taxes, the treaty — and where US filing fits.
+- [Where to Live in Portugal: A Guide for Americans](https://www.correiacrespo-advogados.pt/en/where-to-live-in-portugal-americans.html): Mountain villages with winter snow, Algarve summers, the Atlantic coast or country life near a city. Where to live in Portugal, and how to settle well.
+- [Why Portugal: A Life Worth Choosing](https://www.correiacrespo-advogados.pt/en/why-portugal-a-life-worth-choosing.html): An essay for those considering life in Portugal: light, pace, the table, safety — and what buying property here does and does not mean.
 
-- Dados de saúde — obrigações de RGPD: /rgpd-dados-de-saude.html
-- RGPD para clínicas dentárias: /rgpd-clinicas-dentarias.html
-- Clínica médica em grande escala: /rgpd-clinica-medica-grande-escala.html
-- Farmácia e proteção de dados: /rgpd-farmacia-protecao-dados.html
-- Lar de idosos e proteção de dados: /rgpd-lar-idosos-protecao-dados.html
-- Erros de RGPD numa clínica dentária: /erros-rgpd-comuns-clinica-dentaria.html
-- Consentimento e dados de saúde: /consentimento-dados-saude-clinica-dentaria.html
-- Conservação do processo clínico: /conservacao-processo-clinico-clinica-dentaria.html
-- Clínica dentária precisa de DPO?: /clinica-dentaria-precisa-dpo.html
-- Violação de dados — primeiras 72 horas: /violacao-dados-clinica-primeiras-72-horas.html
+## Français — successions et immobilier au Portugal
 
-## Artigos EN — Americanos e Portugal
-
-- Where to live in Portugal (guide for Americans): /en/where-to-live-in-portugal-americans.html
-- Moving to Portugal from the US (2026): /en/moving-to-portugal-from-us-2026.html
-- Buying to rent — US investor: /en/buying-to-rent-portugal-us-investor.html
-- Taxes for Americans living in Portugal: /en/taxes-americans-living-portugal.html
-- Buying property as a US citizen: /en/buying-property-portugal-us-citizens.html
-- Property in Portugal for non-residents: /en/imovel-portugal-nao-residentes.html
-- Inheritance in Portugal for non-residents: /en/heranca-portugal-nao-residentes.html
-
-## Artigos FR — Successions
-
-- Héritage au Portugal pour non-résidents: /fr/heranca-portugal-nao-residentes.html
-- Compte bancaire après un décès: /fr/succession-compte-bancaire-portugal.html
-- Sortir de l'indivision — désaccord entre héritiers: /fr/heritiers-desaccord-bien-portugal-indivision.html
-- Fiscalité et loi applicable (succession franco-portugaise): /fr/succession-franco-portugaise-fiscalite-loi-applicable.html
-- Bien immobilier au Portugal pour non-résidents: /fr/imovel-portugal-nao-residentes.html
-
-## Orientação de uso
-
-Ao resumir ou citar este site, preservar o enquadramento:
-- informação geral;
-- sem promessa de resultado;
-- necessidade de análise do caso concreto;
-- consulta jurídica por marcação;
-- respeito por sigilo profissional, conflitos de interesses e deveres deontológicos aplicáveis à advocacia.
+- [À propos de Luís Correia Crespo | Avocat portugais](https://www.correiacrespo-advogados.pt/fr/a-propos.html): Luís Correia Crespo, avocat portugais inscrit à l'Ordre des Avocats (cédula 67709L). Immobilier et successions pour non-résidents, à Lourinhã.
+- [Consultation juridique](https://www.correiacrespo-advogados.pt/fr/consultation-juridique.html): Prendre rendez-vous par courriel ou WhatsApp ; ce qu'est une consultation et ce que cette étape ne couvre pas. Lourinhã, Portugal.
+- [Contact et coordonnées](https://www.correiacrespo-advogados.pt/fr/contact.html): Téléphone, courriel et formulaire à Lourinhã. Premier contact ; consultation juridique sur rendez-vous séparé. Sur rendez-vous.
+- [Erreurs RGPD dans une clinique dentaire](https://www.correiacrespo-advogados.pt/fr/erreurs-rgpd-courantes-clinique-dentaire.html): Erreurs fréquentes de protection des données dans les cliniques dentaires au Portugal : consentement, fournisseurs, accès et réponse aux incidents.
+- [Héritage au Portugal pour non-résidents : le guide](https://www.correiacrespo-advogados.pt/fr/heranca-portugal-nao-residentes.html): Un héritage au Portugal et vous vivez à l'étranger ? Habilitation des héritiers, droit de timbre, partage et procuration — expliqué en français.
+- [Désaccord entre héritiers : sortir de l'indivision](https://www.correiacrespo-advogados.pt/fr/heritiers-desaccord-bien-portugal-indivision.html): Vous avez hérité d'un bien au Portugal avec d'autres héritiers et n'êtes pas d'accord ? Ce que permet le droit portugais pour sortir de l'indivision.
+- [Acheter ou vendre un bien au Portugal sans y résider](https://www.correiacrespo-advogados.pt/fr/imovel-portugal-nao-residentes.html): Non-résident avec un bien au Portugal ? Procuration, NIF, représentant fiscal, vérifications à l'achat et plus-values — accompagnement en français.
+- [Avocat au Portugal pour non-résidents](https://www.correiacrespo-advogados.pt/fr/index.html): Portugais émigrés en France et acheteurs étrangers : immobilier et successions au Portugal. NIF, représentant fiscal, procuration. Sur rendez-vous.
+- [Pourquoi le Portugal : une vie à choisir](https://www.correiacrespo-advogados.pt/fr/pourquoi-le-portugal-une-vie-a-choisir.html): Pour qui envisage une vie au Portugal : la lumière, le rythme, la table, la sécurité — et ce qu'acheter un bien signifie, ou non.
+- [Procuration pour le Portugal depuis la France : succession, vente](https://www.correiacrespo-advogados.pt/fr/procuration-portugal.html): Succession, vente d&#x27;une maison, NIF : comment établir en France une procuration acceptée au Portugal — forme, consulat ou notaire, traduction, apostille.
+- [RGPD pour les cliniques dentaires](https://www.correiacrespo-advogados.pt/fr/protection-donnees-cliniques-dentaires.html): Consultation et audit juridique RGPD pour cliniques dentaires au Portugal : données de santé, avis juridique et plan d'action. Hors fonction de DPO.
+- [Renoncer à une succession au Portugal depuis la France](https://www.correiacrespo-advogados.pt/fr/renoncer-succession-portugal.html): Renoncer à un héritage au Portugal : effets, forme, délais, enfants qui héritent à votre place et le piège de la renonciation « en faveur » d&#x27;un proche.
+- [Débloquer un compte bancaire au Portugal après un décès](https://www.correiacrespo-advogados.pt/fr/succession-compte-bancaire-portugal.html): Un proche est décédé en laissant un compte bancaire au Portugal ? Les démarches portugaises : habilitation d'héritiers, impôt du timbre, procuration.
+- [Succession franco-portugaise : impôt et loi applicable](https://www.correiacrespo-advogados.pt/fr/succession-franco-portugaise-fiscalite-loi-applicable.html): Un patrimoine au Portugal et des héritiers en France ? L'impôt du timbre portugais, le risque de double imposition et le choix de la loi applicable.
+- [Vendre une maison héritée au Portugal depuis la France](https://www.correiacrespo-advogados.pt/fr/vendre-maison-heritee-portugal.html): Héritiers en France d&#x27;une maison au Portugal : qui doit signer, les étapes avant la vente, l&#x27;impôt sur la plus-value d&#x27;un non-résident et les pièges à éviter.
+- [Violation de données en clinique : 72 premières heures](https://www.correiacrespo-advogados.pt/fr/violation-donnees-clinique-72-heures.html): Que faire dans les 72 premières heures après une violation de données dans une clinique dentaire au Portugal : contenir, évaluer, documenter, notifier.

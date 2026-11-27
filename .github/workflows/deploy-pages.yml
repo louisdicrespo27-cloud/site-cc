@@ -25,6 +25,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -48,3 +50,10 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Avisar o Bing das páginas alteradas (IndexNow)
+        if: github.event_name == 'push'
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: a18a07fbae6b6c2bf746f498c20aeb85
+        run: node scripts/indexnow.mjs "${{ github.event.before }}" "${{ github.sha }}"

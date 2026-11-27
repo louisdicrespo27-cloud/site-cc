@@ -5,7 +5,7 @@
   "description": "Site estático — Correia Crespo Advogados (PT)",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "seo": "node scripts/normalize-seo.mjs",
+    "seo": "node scripts/normalize-seo.mjs && node scripts/build-llms.mjs",
     "qa:i18n": "node scripts/qa-i18n.mjs",
     "qa:form": "node scripts/qa-form.mjs",
     "qa:validate": "node scripts/qa-validate.mjs",
