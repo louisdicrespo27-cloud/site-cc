@@ -2419,3 +2419,29 @@ html[lang^="zh"] h1, html[lang^="zh"] h2, html[lang^="zh"] h3{
   .language-switcher a,
   .language-switcher__current{ min-width: 26px; padding: 0 1px; font-size: 0.72rem; }
 }
+
+/* Caixa «Em resumo» e índice nos artigos-pilar */
+.in-short{
+  margin: var(--space-lg) 0;
+  padding: var(--space-md) var(--space-lg);
+  background: var(--panel);
+  border: 1px solid var(--stroke);
+  border-left: 4px solid var(--brand);
+  border-radius: var(--radius);
+}
+.in-short__title, .toc__title{
+  margin: 0 0 var(--space-sm);
+  font-weight: 700;
+  color: var(--text);
+}
+.in-short ul{ margin: 0; padding-left: 1.2rem; }
+.in-short li + li{ margin-top: 6px; }
+.toc{
+  margin: 0 0 var(--space-xl);
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius);
+}
+.toc ol{ margin: 0; padding-left: 1.2rem; columns: 2; column-gap: var(--space-lg); }
+.toc li{ break-inside: avoid; margin-bottom: 4px; }
+@media (max-width: 640px){ .toc ol{ columns: 1; } }
