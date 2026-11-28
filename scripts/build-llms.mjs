@@ -37,13 +37,14 @@ function meta(rel) {
 }
 
 function group(rel) {
-  if (rel.startsWith('en/')) return /heranca|inherit|will|refuse/.test(rel) ? 'en-inh' : 'en';
+  if (rel.startsWith('en/')) return /heranca|inherit|will|refuse|trust|crypto/.test(rel) ? 'en-inh' : 'en';
   if (rel.startsWith('fr/')) return 'fr';
   if (rel.startsWith('zh/')) return 'zh';
   if (/^(index|particulares|empresas|artigos-e-guias|consulta-juridica|contactos|sobre|advogado-lourinha)/.test(rel)) return 'main';
   if (/condominio|gestao-de-condominio/.test(rel)) return 'condo';
   if (/rgpd|clinica|dados/.test(rel)) return 'rgpd';
-  if (/irs|acoes|anexo-j|mais-valias|dividendos|w-8ben/.test(rel)) return 'tax';
+  if (/burla|pagamento-nao-autorizado/.test(rel)) return 'fraud';
+  if (/irs|acoes|anexo-j|mais-valias|dividendos|w-8ben|cripto/.test(rel)) return 'tax';
   if (/heranca|estrangeiro|residentes|imovel-portugal/.test(rel)) return 'abroad';
   if (/empresa|gerente|socios|fianca|fatura|cobranca|contratos|agricultura|produto-agricola|construcao|trabalhos-extra|obra|insolvencia|execu/.test(rel)) return 'biz';
   return 'family';
@@ -53,6 +54,7 @@ const SECTIONS = [
   ['main', 'Páginas principais (português)'],
   ['family', 'Particulares: família, arrendamento, prova e imóveis'],
   ['tax', 'Impostos e investimentos (IRS)'],
+  ['fraud', 'Burlas e pagamentos'],
   ['biz', 'Empresas, gerentes e cobrança'],
   ['condo', 'Condomínios'],
   ['rgpd', 'RGPD e dados de saúde'],
