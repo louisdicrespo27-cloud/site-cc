@@ -2456,3 +2456,16 @@ html[lang^="zh"] h1, html[lang^="zh"] h2, html[lang^="zh"] h3{
 .toc ol{ margin: 0; padding-left: 1.2rem; columns: 2; column-gap: var(--space-lg); }
 .toc li{ break-inside: avoid; margin-bottom: 4px; }
 @media (max-width: 640px){ .toc ol{ columns: 1; } }
+
+/* Larguras intermédias (981–1199 px): os menus EN/FR têm etiquetas longas e partiam-se em várias linhas.
+   Etiquetas numa só linha, um pouco mais pequenas; «Home/Accueil» fica no logótipo e «Contact» no botão. */
+@media (min-width: 981px) and (max-width: 1199px){
+  .nav-links{ gap: 2px; }
+  .nav-links > a,
+  .nav-group-toggle{ white-space: nowrap; padding: 8px 7px; font-size: 0.875rem; }
+  .nav-links a.btn{ padding: 8px 12px; }
+  .nav-links > a[data-nav="home"],
+  .nav-links > a[data-nav="contact"]{ display: none; } /* o botão ao lado já leva ao contacto */
+  .language-switcher a,
+  .language-switcher__current{ padding: 0 3px; min-width: 30px; }
+}
