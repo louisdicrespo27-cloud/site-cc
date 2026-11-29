@@ -2469,3 +2469,19 @@ html[lang^="zh"] h1, html[lang^="zh"] h2, html[lang^="zh"] h3{
   .language-switcher a,
   .language-switcher__current{ padding: 0 3px; min-width: 30px; }
 }
+
+/* Acessibilidade (WCAG 1.4.1): dentro do texto, as ligações não podem distinguir-se só pela cor.
+   Sublinhado discreto em parágrafos, listas e tabelas do conteúdo; botões e menus ficam como estão. */
+main p a:not(.btn),
+main li a:not(.btn),
+main td a:not(.btn){
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+}
+main p a:not(.btn):hover,
+main li a:not(.btn):hover,
+main td a:not(.btn):hover{
+  text-decoration-color: currentColor;
+}

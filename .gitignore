@@ -24,3 +24,6 @@ dist/
 # Env / segredos
 .env
 .env.*
+
+# Ferramentas locais do assistente (não publicar)
+.claude/
