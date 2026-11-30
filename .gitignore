@@ -27,3 +27,4 @@ dist/
 
 # Ferramentas locais do assistente (não publicar)
 .claude/
+_rascunho-*.html
