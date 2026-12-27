@@ -39,6 +39,7 @@ function meta(rel) {
 function group(rel) {
   if (rel.startsWith('en/')) return /heranca|inherit|will|refuse|trust|crypto/.test(rel) ? 'en-inh' : 'en';
   if (rel.startsWith('fr/')) return 'fr';
+  if (rel.startsWith('de/')) return 'de';
   if (rel.startsWith('zh/')) return 'zh';
   if (/^(index|particulares|empresas|artigos-e-guias|consulta-juridica|contactos|sobre|advogado-lourinha)/.test(rel)) return 'main';
   if (/condominio|gestao-de-condominio/.test(rel)) return 'condo';
@@ -62,6 +63,7 @@ const SECTIONS = [
   ['en-inh', 'English — inheritance and wills in Portugal'],
   ['en', 'English — living, buying and taxes in Portugal for Americans'],
   ['fr', 'Français — successions et immobilier au Portugal'],
+  ['de', 'Deutsch — Erbschaft und Immobilien in Portugal'],
   ['zh', '中文 — 葡萄牙签证、居留与置业'],
 ];
 

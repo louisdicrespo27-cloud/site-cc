@@ -4,11 +4,13 @@
     "pt": "/",
     "en": "/en/index.html",
     "fr": "/fr/index.html",
+    "de": "/de/index.html",
     "zh": "/zh/index.html"
   },
   "clusters": [
     {
       "key": "index",
+      "de": "/de/index.html",
       "pt": "/",
       "en": "/en/index.html",
       "fr": "/fr/index.html",
@@ -16,12 +18,14 @@
     },
     {
       "key": "about",
+      "de": "/de/anwalt.html",
       "pt": "/sobre.html",
       "en": "/en/about.html",
       "fr": "/fr/a-propos.html"
     },
     {
       "key": "contact",
+      "de": "/de/kontakt.html",
       "pt": "/contactos.html",
       "en": "/en/contact.html",
       "fr": "/fr/contact.html"
@@ -34,12 +38,14 @@
     },
     {
       "key": "privacy",
+      "de": "/de/datenschutz.html",
       "pt": "/politica-de-privacidade.html",
       "en": "/en/privacy.html",
       "fr": "/fr/confidentialite.html"
     },
     {
       "key": "legal-notice",
+      "de": "/de/rechtliche-hinweise.html",
       "pt": "/aviso-legal.html",
       "en": "/en/legal-notice.html",
       "fr": "/fr/mentions-legales.html"
@@ -97,6 +103,7 @@
   "noindex": [
     "/pedido-recebido.html",
     "/en/request-received.html",
-    "/fr/demande-recue.html"
+    "/fr/demande-recue.html",
+    "/de/nachricht-eingegangen.html"
   ]
 }

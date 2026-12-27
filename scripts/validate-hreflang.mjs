@@ -11,7 +11,7 @@ const ROOT = path.join(__dirname, '..');
 const SITE = 'https://www.correiacrespo-advogados.pt';
 const map = JSON.parse(fs.readFileSync(path.join(__dirname, 'i18n-map.json'), 'utf8'));
 
-const HREFLANG_CODES = { pt: 'pt-PT', en: 'en', fr: 'fr' };
+const HREFLANG_CODES = { pt: 'pt-PT', en: 'en', fr: 'fr', de: 'de' };
 const failures = [];
 
 function clusterPathToRel(clusterPath) {
@@ -39,7 +39,7 @@ function canonicalOf(html) {
 }
 
 for (const cluster of map.clusters) {
-  const members = ['pt', 'en', 'fr']
+  const members = ['pt', 'en', 'fr', 'de']
     .filter((lang) => cluster[lang])
     .map((lang) => ({
       lang,
@@ -71,7 +71,7 @@ for (const cluster of map.clusters) {
     }
 
     // Línguas ausentes do cluster não devem ter alternate
-    for (const lang of ['pt', 'en', 'fr']) {
+    for (const lang of ['pt', 'en', 'fr', 'de']) {
       if (cluster[lang]) continue;
       const code = HREFLANG_CODES[lang];
       const found = hreflangs.find((h) => h.hreflang === code);

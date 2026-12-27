@@ -166,6 +166,7 @@ function normalizeFormLang(lang) {
   if (raw.startsWith('pt')) return 'pt';
   if (raw.startsWith('en')) return 'en';
   if (raw.startsWith('fr')) return 'fr';
+  if (raw.startsWith('de')) return 'de';
   return 'pt';
 }
 
@@ -239,12 +240,36 @@ const FORM_MESSAGES = {
     errorSummaryTitle: 'Veuillez vérifier les champs signalés :',
     submitting: 'Envoi…',
   },
+  de: {
+    fields: {
+      nome: 'Vollständiger Name',
+      email: 'E-Mail-Adresse',
+      tel: 'Telefon (freiwillig)',
+      mensagem: 'Ihr Anliegen',
+      privacidade: 'Datenschutzerklärung',
+    },
+    errors: {
+      nomeRequired: 'Bitte geben Sie Ihren Namen an.',
+      nomeMin: 'Der Name muss mindestens 2 Zeichen haben.',
+      nomeMax: 'Der Name darf höchstens 120 Zeichen haben.',
+      emailRequired: 'Bitte geben Sie Ihre E-Mail-Adresse an.',
+      emailMax: 'Die E-Mail-Adresse darf höchstens 254 Zeichen haben.',
+      emailInvalid: 'Bitte geben Sie eine gültige E-Mail-Adresse an.',
+      telMax: 'Die Telefonnummer darf höchstens 40 Zeichen haben.',
+      mensagemMin: 'Bitte beschreiben Sie Ihr Anliegen (mindestens 10 Zeichen).',
+      mensagemMax: 'Ihr Anliegen darf höchstens 2000 Zeichen haben.',
+      privacidade: 'Bitte bestätigen Sie, dass Sie die Datenschutzerklärung gelesen und verstanden haben.',
+    },
+    errorSummaryTitle: 'Bitte prüfen Sie die markierten Felder:',
+    submitting: 'Wird gesendet…',
+  },
 };
 
 const NAV_UI = {
   pt: { open: 'Abrir menu', close: 'Fechar menu' },
   en: { open: 'Open menu', close: 'Close menu' },
   fr: { open: 'Ouvrir le menu', close: 'Fermer le menu' },
+  de: { open: 'Menü öffnen', close: 'Menü schließen' },
 };
 
 function getFormLang() {

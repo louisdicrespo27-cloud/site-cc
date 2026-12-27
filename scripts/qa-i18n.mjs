@@ -24,6 +24,8 @@ const FORBIDDEN = [
   /\bsociété d['']avocats\b/i,
   /\bnotre équipe\b/i,
   /\bnos avocats\b/i,
+  /\bKanzlei\b/i,
+  /\bunser(e|em|en)? (Team|Anwälte|Kanzlei)\b/i,
 ];
 
 const SKIP_DIRS = new Set(['node_modules', '.git', 'dist', 'partials', 'templates', 'docs', 'scripts']);
@@ -68,8 +70,8 @@ function extractNavLinks(html) {
 function isPortuguesePath(href) {
   if (!href || href.startsWith('http') || href.startsWith('mailto:') || href.startsWith('tel:')) return false;
   const clean = href.replace(/^\.\.\//, '').split('#')[0];
-  if (clean.startsWith('en/') || clean.startsWith('fr/')) return false;
-  if (/^(index\.html|about\.html|contact\.html|legal-consultation|privacy|legal-notice|request-received|a-propos|consultation-juridique|confidentialite|mentions-legales|demande-recue)/.test(clean)) return false;
+  if (clean.startsWith('en/') || clean.startsWith('fr/') || clean.startsWith('de/')) return false;
+  if (/^(index\.html|about\.html|contact\.html|legal-consultation|privacy|legal-notice|request-received|a-propos|consultation-juridique|confidentialite|mentions-legales|demande-recue|anwalt\.html|kontakt|datenschutz|rechtliche-hinweise)/.test(clean)) return false;
   return !clean.includes('/') && !/^(imovel-portugal|heranca-portugal|why-portugal|pourquoi-le-portugal|buying-property|conditions\.html)/.test(clean);
 }
 
@@ -84,6 +86,8 @@ const allHtml = walkHtml(ROOT).filter((abs) => {
 
 const enPages = allHtml.filter((abs) => relFromRoot(abs).startsWith('en/'));
 const frPages = allHtml.filter((abs) => relFromRoot(abs).startsWith('fr/'));
+
+const dePages = allHtml.filter((abs) => relFromRoot(abs).startsWith('de/'));
 
 const inbound = new Map();
 for (const abs of allHtml) {
@@ -102,15 +106,17 @@ for (const abs of allHtml) {
   }
 }
 
-for (const abs of [...enPages, ...frPages]) {
+for (const abs of [...enPages, ...frPages, ...dePages]) {
   const rel = relFromRoot(abs);
   const html = fs.readFileSync(abs, 'utf8');
   if (isRedirectStub(html)) continue;
 
-  const lang = rel.startsWith('en/') ? 'en' : 'fr';
+  const lang = rel.slice(0, 2);
   const htmlLang = html.match(/<html\b[^>]*\blang="([^"]+)"/i)?.[1] || '';
   if (lang === 'en' && !htmlLang.startsWith('en')) failures.push(`${rel}: lang HTML incorrecto (${htmlLang})`);
   if (lang === 'fr' && !htmlLang.startsWith('fr')) failures.push(`${rel}: lang HTML incorrecto (${htmlLang})`);
+
+  if (lang === 'de' && !htmlLang.startsWith('de')) failures.push(`${rel}: lang HTML incorrecto (${htmlLang})`);
 
   if (!html.includes('language-switcher')) failures.push(`${rel}: falta seletor de idioma`);
 
@@ -136,7 +142,7 @@ for (const abs of [...enPages, ...frPages]) {
 
   const refs = inbound.get(rel);
   if (!refs || refs.size === 0) {
-    if (!rel.includes('request-received') && !rel.includes('demande-recue') && !rel.includes('conditions.html')) {
+    if (!rel.includes('request-received') && !rel.includes('demande-recue') && !rel.includes('nachricht-eingegangen') && !rel.includes('conditions.html')) {
       failures.push(`${rel}: página órfã (sem inbound interno)`);
     }
   }
@@ -150,7 +156,8 @@ const requiredFr = [
   'fr/index.html', 'fr/a-propos.html', 'fr/contact.html', 'fr/consultation-juridique.html',
   'fr/confidentialite.html', 'fr/mentions-legales.html', 'fr/demande-recue.html',
 ];
-for (const rel of [...requiredEn, ...requiredFr]) {
+const requiredDe = ['de/index.html', 'de/anwalt.html', 'de/kontakt.html', 'de/datenschutz.html', 'de/rechtliche-hinweise.html', 'de/nachricht-eingegangen.html'];
+for (const rel of [...requiredEn, ...requiredFr, ...requiredDe]) {
   if (!fs.existsSync(path.join(ROOT, rel))) failures.push(`${rel}: página obrigatória em falta`);
 }
 
@@ -171,5 +178,5 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log(`qa:i18n PASS (EN: ${enPages.length}, FR: ${frPages.length} páginas)`);
+console.log(`qa:i18n PASS (EN: ${enPages.length}, FR: ${frPages.length}, DE: ${dePages.length} páginas)`);
 if (warnings.length) warnings.forEach((w) => console.warn(' !', w));

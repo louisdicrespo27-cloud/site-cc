@@ -57,6 +57,11 @@ const PATH_I18N_KEY = {
   'fr/protection-donnees-cliniques-dentaires.html': 'gdpr-dental',
   'fr/erreurs-rgpd-courantes-clinique-dentaire.html': 'gdpr-dental-mistakes',
   'fr/violation-donnees-clinique-72-heures.html': 'gdpr-dental-72h',
+  'de/index.html': 'index',
+  'de/anwalt.html': 'about',
+  'de/kontakt.html': 'contact',
+  'de/datenschutz.html': 'privacy',
+  'de/rechtliche-hinweise.html': 'legal-notice',
   'rgpd-clinicas-dentarias.html': 'gdpr-dental',
   'erros-rgpd-comuns-clinica-dentaria.html': 'gdpr-dental-mistakes',
   'violacao-dados-clinica-primeiras-72-horas.html': 'gdpr-dental-72h',
@@ -69,11 +74,12 @@ const SWITCHER_LABELS = {
   pt: 'Idioma',
   en: 'Language',
   fr: 'Langue',
+  de: 'Sprache',
   zh: '语言',
 };
 
-const HREFLANG = { pt: 'pt-PT', en: 'en', fr: 'fr', zh: 'zh-Hans' };
-const LANG_LABEL = { pt: 'PT', en: 'EN', fr: 'FR', zh: '中文' };
+const HREFLANG = { pt: 'pt-PT', en: 'en', fr: 'fr', de: 'de', zh: 'zh-Hans' };
+const LANG_LABEL = { pt: 'PT', en: 'EN', fr: 'FR', de: 'DE', zh: '中文' };
 
 function isRedirectStub(html) {
   return (
@@ -121,6 +127,7 @@ function extractI18nKey(html, rel) {
 function detectLang(rel) {
   if (rel.startsWith('en/')) return 'en';
   if (rel.startsWith('fr/')) return 'fr';
+  if (rel.startsWith('de/')) return 'de';
   if (rel.startsWith('zh/')) return 'zh';
   return 'pt';
 }
@@ -144,7 +151,7 @@ function resolveClusterUrls(i18nMap, key, fromRel) {
   const cluster = i18nMap.clusters.find((c) => c.key === key);
   const hubs = i18nMap.hubs;
   const result = {};
-  for (const lang of ['pt', 'en', 'fr', 'zh']) {
+  for (const lang of ['pt', 'en', 'fr', 'de', 'zh']) {
     const abs = cluster && cluster[lang] ? cluster[lang] : hubs[lang];
     result[lang] = relativeHref(fromRel, clusterPathToFile(abs));
   }
@@ -166,12 +173,14 @@ function buildLanguageSwitcher(fromRel, currentLang, i18nKey, i18nMap) {
   const ptItem = renderLangItem('pt', urls.pt, currentLang === 'pt');
   const enItem = renderLangItem('en', urls.en, currentLang === 'en');
   const frItem = renderLangItem('fr', urls.fr, currentLang === 'fr');
+  const deItem = renderLangItem('de', urls.de, currentLang === 'de');
   const zhItem = renderLangItem('zh', urls.zh, currentLang === 'zh');
   return `<nav class="language-switcher" aria-label="${label}">
   <ul class="language-switcher__list">
     <li>${ptItem}</li>
     <li>${enItem}</li>
     <li>${frItem}</li>
+    <li>${deItem}</li>
     <li>${zhItem}</li>
   </ul>
 </nav>`;
@@ -218,6 +227,7 @@ function replaceBuiltFooterRegion(html, footerHtml) {
 function resolveHeaderPartial(rel) {
   if (rel.startsWith('en/')) return path.join(PARTIALS, 'header-en.html');
   if (rel.startsWith('fr/')) return path.join(PARTIALS, 'header-fr.html');
+  if (rel.startsWith('de/')) return path.join(PARTIALS, 'header-de.html');
   if (rel.startsWith('zh/')) return path.join(PARTIALS, 'header-zh.html');
   return path.join(PARTIALS, 'header.html');
 }
@@ -225,6 +235,7 @@ function resolveHeaderPartial(rel) {
 function resolveFooterPartial(rel) {
   if (rel.startsWith('en/')) return path.join(PARTIALS, 'footer-en.html');
   if (rel.startsWith('fr/')) return path.join(PARTIALS, 'footer-fr.html');
+  if (rel.startsWith('de/')) return path.join(PARTIALS, 'footer-de.html');
   if (rel.startsWith('zh/')) return path.join(PARTIALS, 'footer-zh.html');
   return path.join(PARTIALS, 'footer.html');
 }
