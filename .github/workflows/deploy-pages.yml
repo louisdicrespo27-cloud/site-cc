@@ -1,6 +1,10 @@
 # Build e deploy para GitHub Pages
 # Publica o site estático em cada push na branch main.
 # Em Settings > Pages do repositório, escolha "GitHub Actions" como source.
+#
+# Segurança: as ações externas estão presas a um commit exato (não a uma etiqueta, que pode
+# ser mudada); só o passo de publicação tem permissão para publicar; o filtro de segurança
+# trava a publicação se aparecer código, formulário ou redirecionamento desconhecido.
 
 name: Deploy to GitHub Pages
 
@@ -9,30 +13,26 @@ on:
     branches: [ main ]
   workflow_dispatch:  # permite executar manualmente em Actions
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: "pages"
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment: github-pages
+  build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
-          fetch-depth: 2
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
+          persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: '20'
 
@@ -42,18 +42,52 @@ jobs:
           npm run seo
           npm run prepare:public
 
+      - name: Filtro de segurança
+        run: node scripts/vigia-seguranca.mjs --filtro
+
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4.0.0
         with:
           path: './dist'
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0
+
+  indexnow:
+    needs: deploy
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '20'
 
       - name: Avisar o Bing das páginas alteradas (IndexNow)
-        if: github.event_name == 'push'
         continue-on-error: true
         env:
           INDEXNOW_KEY: a18a07fbae6b6c2bf746f498c20aeb85
-        run: node scripts/indexnow.mjs "${{ github.event.before }}" "${{ github.sha }}"
+          ANTES: ${{ github.event.before }}
+          DEPOIS: ${{ github.sha }}
+        run: node scripts/indexnow.mjs "$ANTES" "$DEPOIS"

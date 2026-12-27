@@ -1,0 +1,40 @@
+# Duas vezes por dia, compara o site em linha com o original deste repositório e confere
+# DNS, certificado e validade do domínio. Se algo não bater certo, a corrida falha e o
+# GitHub avisa por email. Só lê: não tem permissão para alterar nada.
+
+name: Vigia de segurança
+
+on:
+  schedule:
+    - cron: '23 6,17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vigia-seguranca
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '20'
+
+      - name: Reconstruir o original
+        run: |
+          npm run build
+          npm run seo
+          npm run prepare:public
+
+      - name: Verificar
+        run: node scripts/vigia-seguranca.mjs --filtro --em-linha
